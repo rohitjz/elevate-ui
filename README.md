@@ -1,5 +1,7 @@
 # elevate-ui
 
+> Also in my skills collection: [rohitjz/skills](https://github.com/rohitjz/skills/tree/main/skills/design/elevate-ui) under `skills/design/`.
+
 A Claude skill that turns a flat, generic, "AI-generated-looking" web page into something that looks like a tasteful designer built it.
 
 It isn't a theme or a component library. It's a **repeatable pass** over three axes, plus the one fix that matters most.
